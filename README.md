@@ -1,9 +1,6 @@
 # Welcome! 🌌
 
-**Visiting Student Researcher at Stanford University**, finishing next year my MSc. at [ENSTA Paris](https://www.ensta.fr/en) (Data & AI specialization).  
-📧 [yverneau@stanford.edu](mailto:yverneau@stanford.edu) · 💼 [linkedin.com/in/camille-yverneau](https://linkedin.com/in/camille-yverneau)
-
-My name is Camille Yverneau, I am an engineering student at ENSTA Paris specialized in AI, currently doing a research internship at Stanford on galaxy cluster detection using deep learning.
+My name is Camille Yverneau, I am a Visiting Student Researcher at Stanford University and an engineering student at ENSTA Paris (AI specialization), currently working on galaxy cluster detection using deep learning.
 
 I am currently working on:
 
