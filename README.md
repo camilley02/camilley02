@@ -1,15 +1,13 @@
 # Welcome! 🌌
 
-My name is Camille Yverneau, I am a Visiting Student Researcher at Stanford University and an engineering student at ENSTA Paris (AI specialization), currently working on galaxy cluster detection using deep learning.
+My name is Camille Yverneau, I am a Visiting Student Researcher at Stanford University and an engineering student at ENSTA Paris (AI specialization). I am currently working on:
 
-I am currently working on:
-
-* 🔭 Fine-tuning object detection models (DETR, DINO) on astronomical images for galaxy cluster detection at Stanford University in collaboration with Université Paris Cité
+* 🔭 Galaxy cluster detection: fine-tuning object detection models (DETR, DINO) on astronomical images (Stanford University & Université Paris Cité)
 
 I have already worked on:
 
 * 🌌 [Denoising-Astrophysical-Data](https://github.com/camilley02/Denoising-Astrophysical-Data): 3D astronomical image denoising pipeline (Autoencoder & U-Net 3D from scratch, PyTorch) at Université Laval
-* 🧪 [Denoising-Synthetic-3D-Filaments](https://github.com/camilley02/Denoising-Synthetic-3D-Filaments): Synthetic 3D data generation and hyperparameter tuning prior to transfer on real observational data for the denoising pipeline of the [Denoising Astrophysical Data Project](https://github.com/camilley02/Denoising-Astrophysical-Data) (Université Laval)
+* 🔭 [Denoising-Synthetic-3D-Filaments](https://github.com/camilley02/Denoising-Synthetic-3D-Filaments): Synthetic 3D data generation and hyperparameter tuning prior to transfer on real observational data for the denoising pipeline of the [Denoising Astrophysical Data Project](https://github.com/camilley02/Denoising-Astrophysical-Data) (Université Laval)
 * 🌍 [TP3-INF8225](https://github.com/camilley02/TP3-INF8225): Machine translation models (GRU, Transformer from scratch): 94.5% top-10 accuracy (Polytechnique Montréal)
 * 🗣️ Reimplementation of a multimodal VLM (SigLIP-ViT + Gemma) for Visual Question Answering, with cross-attention and image-text tokenization from scratch
 * 🍷 Wine quality prediction: 🏆 1st place on Kaggle (RMSE: 0.33)
